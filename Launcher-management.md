@@ -67,3 +67,30 @@ To prevent that, you have to go to `TeamSpeak 3 Client\html` and rename `myteams
 After making all those changes, you should be good to go!
 
 # Creating and updating mods
+
+## File structure on the server
+Note: All those directories can be changed in `launcher_config.py` for your own launcher.
+
+However, in general, the file structure on the server is as follows:
+```
+www/                                                # <- http root, served as "/" from the browser
+www/metadata.json                                   # <- Main source of information for the launcher
+www/torrents/                                       # <- Directory containing all the torrents
+www/torrents/@RHSAFRF-2017-01-20_1484870611.torrent # <- Example torrent for the @RHSAFRF mod
+www/mods/                                           # <- Directory containing the mod files (for torrent webseeds)
+www/mods/@RHSAFRF                                   # <- All files for @RHSAFRF (this path is declared in the torrent)
+```
+
+## Launcher modus operandi
+The first thing the launcher does after start is to retrieve the `metadata.json` file from the server.
+This file contains information about all the available and required mods, all the servers, everything.
+
+After getting that information, the launcher checks for mods on the disk. The first time you will have to get a mod you will always be shown the INSTALL button because the launcher has no metadata about that mod stored on disk so it has no way of knowing if what you have matches the requirements.
+
+On subsequent runs, the mods will be checked against metadata available offline:
+* Have any of the torrents' timestamps changed
+* Has any file's modification time changed
+* Has any file's size changed
+* Is there any superfluous file based on the torrent file description
+
+If any of those conditions is met, the launcher will present you with an INSTALL button.
