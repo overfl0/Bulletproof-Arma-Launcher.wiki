@@ -17,7 +17,7 @@ You actually have two ways of keeping track of changes:
 Note: You can copy files from either `tacbf` or `frontline` and modify them to customize your launcher.
 
 ## Select your launcher as the current one
-Copy `Bulletproof\src\launcher_config\config\select_sample.py` to `select_sample.py` and replace the `config_dir` value with the name of the directory you've created above.
+Copy `Bulletproof\src\launcher_config\config_select_sample.py` to `config_select.py` and replace the `config_dir` value with the name of the directory you've created above.
 
 ## Configure the launcher
 Copy `Bulletproof\src\launcher_config\config\launcher_config_sample.py` to `resources\yournamehere\launcher_configuration.py` and fill it accordingly.
