@@ -98,11 +98,9 @@ Most of those values should hopefully be be self-explanatory. Here are the value
 
 # Creating and updating mods
 
-Note that if you don't want to impact users using the launcher at the moment you're updating, you can work on a temporary `metadata.json` file by setting a custom value of `metadata_path` the devmode file `devmode.conf` and then renaming the file on the server.
+*Note that if you don't want to impact users using the launcher at the moment you're updating, you can work on a temporary `metadata.json` file by setting a custom value of `metadata_path` the devmode file `devmode.conf` and then renaming the file on the server.*
 
 The most common operation - updating of the mods - has been automated. The other ones still have to be performed manually.
-
-
 
 ## Creating a new metadata.json
 Just copy the minimal `metadata.json` from above and modify its values. There is no management interface for that (yet).
