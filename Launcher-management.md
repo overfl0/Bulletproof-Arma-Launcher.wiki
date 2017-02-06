@@ -66,6 +66,14 @@ To prevent that, you have to go to `TeamSpeak 3 Client\html` and rename `myteams
 
 After making all those changes, you should be good to go!
 
+## Making changes to the launcher python code
+Right now, `master` is the branch that is not used for development, only for merging code for releases.
+`next` is used for development and contains "stable" improvements that will be merged to master in the next release.
+
+I'm considering switching to a `release` / `master` branch set (instead of `master` / `next` as it is now).
+
+Note for development: the whole code is Python 2 but I'm considering the possibility to port everything to Python 3. I don't know yet if or when that would happen. Contact me if you are planning on making important changes to the code.
+
 # Mod management
 ## File structure on the server
 Note: All those directories can be changed in `launcher_config.py` for your own launcher.
@@ -208,3 +216,5 @@ Hopefully the steps below will eventually be merged to one and only step: "Click
 5. Restart the launcher, click INSTALL. This will start the syncing process, realize you have all the files and turn you into a torrent seeder that upload data.
 
 Once you're seeding, you can start the download on your server and/or seedboxes. You are recommended to setup an rtorrent installation that will watch for new `.torrent` files and start downloading automatically (and remove [not stop!] torrents that have had `.torrent` files deleted).
+
+Note: Depending on the torrent tracker (that's why you are recommended to have you private tracker set up) the tracker may take some time (up to a minute) to register the new torrent. You should refresh your torrent connection on your seedboxes if the upload is not starting within the first 20 seconds (Ctrl+T in single torrent view in rtorrent).
