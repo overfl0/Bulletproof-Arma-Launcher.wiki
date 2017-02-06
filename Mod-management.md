@@ -111,7 +111,9 @@ Don't forget about commas between server entries but not at the end!
 
 ## Adding new mods
 As of now, you have to modify the file semi-manually. There is no management interface for that (yet).
+
 Create a new entry for a mod, based on what is provided in the minimal metadata.json. Set `foldername` to the right directory name and ensure the mod files you want to upload are in the right sub-directory of the directory set in OPTIONS. You can set `torrent-timestamp` to any dummy value.
+
 Don't forget about commas between mods entries but not at the end!
 
 Then proceed as if you were updating the mods, below.
