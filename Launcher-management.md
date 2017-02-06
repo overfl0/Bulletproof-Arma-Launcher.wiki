@@ -18,6 +18,7 @@ Here should be a small text about how wonderful is the world you're about to ent
          1. [ts_* (devmode.conf)](Running-and-making-changes-to-the-launcher#ts_-devmodeconf)
    1. [Installing real Teamspeak](Running-and-making-changes-to-the-launcher#installing-real-teamspeak)
    1. [Making changes to the launcher python code](Running-and-making-changes-to-the-launcher#making-changes-to-the-launcher-python-code)
+
 1. [[Mod management|Mod-management]]
    1. [File structure on the server](Mod-management#file-structure-on-the-server)
    1. [Launcher modus operandi](Mod-management#launcher-modus-operandi)
@@ -29,5 +30,5 @@ Here should be a small text about how wonderful is the world you're about to ent
       1. [Adding new mods](Mod-management#adding-new-mods)
       1. [Updating mods](Mod-management#updating-mods)
          1. [Preparing for the mod update](Mod-management#preparing-for-the-mod-update)
-       1. [The update](Mod-management#the-update)
+         1. [The update](Mod-management#the-update)
 
