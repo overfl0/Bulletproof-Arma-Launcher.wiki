@@ -98,7 +98,7 @@ Most of those values should hopefully be be self-explanatory. Here are the value
 
 # Creating and updating mods
 
-*Note that if you don't want to impact users using the launcher at the moment you're updating, you can work on a temporary `metadata.json` file by setting a custom value of `metadata_path` the devmode file `devmode.conf` and then renaming the file on the server.*
+*Note that if you don't want to impact users using the launcher at the moment you're updating, you can work on a temporary `metadata.json` file by setting a custom value of `metadata_path` in [[the devmode file|Running-and-making-changes-to-the-launcher#devmodeconf]] `devmode.conf` and then renaming the file on the server.*
 
 The most common operation - updating of the mods - has been automated. The other ones still have to be performed manually.
 
@@ -122,7 +122,7 @@ Note: As of now, due to a bug, you cannot make an auto-update of a launcher that
 
 ### Preparing for the mod update
 
-* Open `devmode.conf` and set `create_torrents` to `true`.
+* Open [[devmode.conf|Running-and-making-changes-to-the-launcher#devmodeconf]] and set `create_torrents` to `true`.
 * Fill all the values in the same section that are not marked as optional
 * Remember about adding at least one torrent tracker. The one provided is an open tracker but you'll feel safer if you'll be using your own tracker.
 * Setting webseeds is good for people who have torrent connections throttled by their ISP. If present, the launcher will try getting particular files using the http protocol from there.
