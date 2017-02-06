@@ -1,0 +1,144 @@
+# File structure on the server
+Note: All those directories can be changed in `launcher_config.py` for your own launcher.
+
+However, in general, the file structure on the server is as follows:
+```
+www/                                                # <- http root, served as "/" from the browser
+www/metadata.json                                   # <- Main source of information for the launcher
+www/torrents/                                       # <- Directory containing all the torrents
+www/torrents/@RHSAFRF-2017-01-20_1484870611.torrent # <- Example torrent for the @RHSAFRF mod
+www/mods/                                           # <- Directory containing the mod files (for torrent webseeds)
+www/mods/@RHSAFRF                                   # <- All files for @RHSAFRF (this path is declared in the torrent)
+```
+
+# Launcher modus operandi
+The first thing the launcher does after start is to retrieve the `metadata.json` file from the server.
+This file contains information about all the available and required mods, all the servers, everything.
+
+After getting that information, the launcher checks for mods on the disk. The first time you will have to get a mod you will always be shown the INSTALL button because the launcher has no metadata about that mod stored on disk so it has no way of knowing if what you have matches the requirements.
+
+On subsequent runs, the mods will be checked against metadata available offline:
+* Have any of the torrents' timestamps changed
+* Has any file's modification time changed
+* Has any file's size changed
+* Is there any superfluous file based on the torrent file description
+
+If any of those conditions is met, the launcher will present you with an INSTALL button. When clicking INSTALL, the syncing process will begin:
+
+1. The torrent path is deducted from the metadata.json file:<br/> for example `http://my-awesome-launcher.com/torrents/@RHSAFRF-2017-01-20_1484870611.torrent`.
+  * The rule is: `<domain>`/`<torrents-path from config>`/`<full_name>`-`<torrent-timestamp>`.torrent
+  * `domain` and `torrents-path from config` are hardcoded in `launcher_config.py`
+  * `full_name` and `torrent-timestamp` are taken from the mod entry in `metadata.json`
+2. Download that `.torrent` file and store the torrent timestamp for future checks
+3. Download all the mods with BitTorrent, using the `.torrent` files
+4. Go through all the mods' directories and delete all the files not present in the `.torrent` file
+5. Save all the files' sizes and timestamps for future checks
+
+*Note: The timestamp is format is `YYYY-MM-DD-UnixTimestamp`. YYYY-MM-DD is deducted from the unix timestamp. This is done to make the date human-readable while retaining the accuracy of a timestamp.*
+
+After all the synchronization process is done, the user is presented with the PLAY button to start the game.
+
+# metadata.json
+
+Minimal metadata.json:
+```
+{
+    "protocol": "1.0",
+    "launcher":
+    {
+        "full_name": "My Awesome Launcher",
+        "foldername": "<yourlaunchername>_autoupdate",
+        "torrent-timestamp": "2017-02-05_1486317382",
+        "version": "1.8.0"
+    },
+
+    "teamspeak": "1.2.3.4:1234",
+
+    "servers":
+    [
+        {
+            "name": "My awesome Server",
+            "ip": "1.2.3.4",
+            "port": "1234",
+            "password": "hackme",
+            "teamspeak": "1.2.3.4:1234",
+        }
+    ],
+
+    "mods":
+    [
+        {
+            "full_name": "RHSAFRF",
+            "foldername": "@RHSAFRF",
+            "torrent-timestamp": "2017-01-20_1484870611"
+        }
+    ]
+}
+```
+
+## Explanation of the values
+
+Most of those values should hopefully be be self-explanatory. Here are the values that need more explanation:
+
+`protocol` - If it ever changes, the users will get a popup saying they have to download the launcher manually. Used as a last chance fallback when something big has been messed up and the autoupdate mechanism does not work. Never used in the last 2 years :).
+
+`launcher` - Section for describing the latest version of the launcher. `version` is compared with the local launcher version. If it is higher than the local value, an autoupdate is requested (UPGRADE button shown). `foldername` is the same values as with the mods below.
+
+`teamspeak` - *(Optional)* Address to the Teamspeak server to connect when clicking play. If not present, will not connect to TS.
+
+`servers` - List of servers to connect to. The ||| button will show a full list. Clicking PLAY will connect to the first server from the list.
+
+`servers->[]->password` - *(Optional)* The password for the server. Yes. Plaintext :).
+
+`servers->[]->teamspeak` - Address to the Teamspeak server to connect when connecting to this Arma 3 server. Overwrites the global `teamspeak value`.
+
+`mods` - List of mods required to play the game. Can be empty but it makes no sense :).
+
+`mods->[]->foldername` - Name of the top-level directory for the mod. All the mod files will be stored inside.
+
+# Creating and updating mods
+
+Note that if you don't want to impact users using the launcher at the moment you're updating, you can work on a temporary `metadata.json` file by setting a custom value of `metadata_path` the devmode file `devmode.conf` and then renaming the file on the server.
+
+The most common operation - updating of the mods - has been automated. The other ones still have to be performed manually.
+
+
+
+## Creating a new metadata.json
+Just copy the minimal `metadata.json` from above and modify its values. There is no management interface for that (yet).
+
+## Adding new servers and modifying current servers
+As of now, you have to modify the file manually. There is no management interface for that (yet).
+Don't forget about commas between server entries but not at the end!
+
+## Adding new mods
+As of now, you have to modify the file semi-manually. There is no management interface for that (yet).
+Create a new entry for a mod, based on what is provided in the minimal metadata.json. Set `foldername` to the right directory name and ensure the mod files you want to upload are in the right sub-directory of the directory set in OPTIONS. You can set `torrent-timestamp` to any dummy value.
+Don't forget about commas between mods entries but not at the end!
+
+Then proceed as if you were updating the mods, below.
+
+## Updating mods
+
+Note: As of now, due to a bug, you cannot make an auto-update of a launcher that is a signed executable. This applies to Frontline and TacBF as they are using signed executables. If you don't own any code signing certificate, you can safely ignore this notice.
+
+### Preparing for the mod update
+
+* Open `devmode.conf` and set `create_torrents` to `true`.
+* Fill all the values in the same section that are not marked as optional
+* Remember about adding at least one torrent tracker. The one provided is an open tracker but you'll feel safer if you'll be using your own tracker.
+* Setting webseeds is good for people who have torrent connections throttled by their ISP. If present, the launcher will try getting particular files using the http protocol from there.
+
+### The update
+
+Hopefully the steps below will eventually be merged to one and only step: "Click CREATE and follow instructions". This is my goal, actually.
+
+1. Ensure all the mods you **DO NOT** want to update are up to date. For this, run the launcher once and and click INSTALL if visible (does not apply if it's your very first time adding mods and no mods are on the server yet). The PLAY button should be visible when running the launcher.
+2. Ensure all the mods to be updated are present in the right directories and are all in a subdirectory of the directory set in OPTIONS.
+3. Run the launcher and click CREATE. The launcher will then create new torrents of every mod that has changed in relation to cached data. New mods are considered as changed.
+4. Check the confirmation box and confirm you want to upload the files. The launcher will then delete the old `.torrent` files of old mods, wait `server_torrent_delay` seconds and upload new `.torrent` files and, finally, update the metadata file with the right timestamps.
+5. Restart the launcher, click INSTALL. This will start the syncing process, realize you have all the files and turn you into a torrent seeder that upload data.
+
+Once you're seeding, you can start the download on your server and/or seedboxes. You are recommended to setup an rtorrent installation that will watch for new `.torrent` files and start downloading automatically (and remove [not stop!] torrents that have had `.torrent` files deleted).
+
+*Note: Depending on the torrent tracker (that's why you are recommended to have you private tracker set up) the tracker may take some time (up to a minute) to register the new torrent. You should refresh your torrent connection on your seedboxes if the upload is not starting within the first 20 seconds (Ctrl+T in single torrent view in rtorrent).*
