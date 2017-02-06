@@ -25,6 +25,9 @@ Copy `Bulletproof\src\launcher_config\config\launcher_config_sample.py` to `reso
 ## Note on reusing assets from TacBF or Frontline
 While it is okay to use the layout and code for your launcher, we would like to ask you to change the graphics of the launcher if you plan to go public. What we mean by that is to change at least the background and the logo. More if possible.
 
+If you use the launcher, give me a shoutout so I know that this software is useful :).
+By doing so you will also ensure that I will contact you before making any big code breaking changes, so it's in your own interest!
+
 # Running and making changes to the launcher
 
 ## Run the launcher
@@ -62,3 +65,5 @@ To prevent that, you have to go to `TeamSpeak 3 Client\html` and rename `myteams
 
 
 After making all those changes, you should be good to go!
+
+# Creating and updating mods
