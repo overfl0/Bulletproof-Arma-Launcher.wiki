@@ -146,3 +146,23 @@ Minimal metadata.json:
     ]
 }
 ```
+
+### Explanation of the values
+
+Most of those values should hopefully be be self-explanatory. Here are the values that need more explanation:
+
+`protocol` - If it ever changes, the users will get a popup saying they have to download the launcher manually. Used as a last chance fallback when something big has been messed up and the autoupdate mechanism does not work. Never used in the last 2 years :).
+
+`launcher` - Section for describing the latest version of the launcher. `version` is compared with the local launcher version. If it is higher than the local value, an autoupdate is requested (UPGRADE button shown). `foldername` is the same values as with the mods below.
+
+`teamspeak` - *(Optional)* Address to the Teamspeak server to connect when clicking play. If not present, will not connect to TS.
+
+`servers` - List of servers to connect to. The ||| button will show a full list. Clicking PLAY will connect to the first server from the list.
+
+`servers->[]->password` - *(Optional)* The password for the server. Yes. Plaintext :).
+
+`servers->[]->teamspeak` - Address to the Teamspeak server to connect when connecting to this Arma 3 server. Overwrites the global `teamspeak value`.
+
+`mods` - List of mods required to play the game
+
+`mods->[]->foldername` - Name of the top-level directory for the mod. All the mod files will be stored inside.
