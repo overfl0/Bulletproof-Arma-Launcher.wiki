@@ -95,7 +95,7 @@ On subsequent runs, the mods will be checked against metadata available offline:
 
 If any of those conditions is met, the launcher will present you with an INSTALL button. When clicking INSTALL, the syncing process will begin:
 
-1. The torrent path is deducted from the metadata.json file: for example `http://my-awesome-launcher.com/torrents/@RHSAFRF-2017-01-20_1484870611.torrent`.
+1. The torrent path is deducted from the metadata.json file:<br/> for example `http://my-awesome-launcher.com/torrents/@RHSAFRF-2017-01-20_1484870611.torrent`.
   * The rule is: `<domain>`/`<torrents-path from config>`/`<full_name>`-`<torrent-timestamp>`.torrent
   * `domain` and `torrents-path from config` are hardcoded in `launcher_config.py`
   * `full_name` and `torrent-timestamp` are taken from the mod entry in `metadata.json`
@@ -104,4 +104,45 @@ If any of those conditions is met, the launcher will present you with an INSTALL
 4. Go through all the mods' directories and delete all the files not present in the `.torrent` file
 5. Save all the files' sizes and timestamps for future checks
 
+*Note: The timestamp is format is `YYYY-MM-DD-UnixTimestamp`. YYYY-MM-DD is deducted from the unix timestamp. This is done to make the date human-readable while retaining the accuracy of a timestamp.*
+
 After all the synchronization process is done, the user is presented with the PLAY button to start the game.
+
+## metadata.json
+
+Minimal metadata.json:
+```
+{
+    "protocol": "1.0",
+    "launcher":
+    {
+        "full_name": "My Awesome Launcher",
+        "foldername": "<yourlaunchername>_autoupdate",
+        "torrent-timestamp": "2017-02-05_1486317382",
+        "version": "1.8.0"
+    },
+
+    "teamspeak": "1.2.3.4:1234",
+
+    "servers":
+    [
+        {
+            "name": "My awesome Server",
+            "ip": "1.2.3.4",
+            "port": "1234",
+            "password": "hackme",
+            "teamspeak": "1.2.3.4:1234",
+        }
+    ],
+
+
+    "mods":
+    [
+        {
+            "full_name": "RHSAFRF",
+            "foldername": "@RHSAFRF",
+            "torrent-timestamp": "2017-01-20_1484870611"
+        }
+    ]
+}
+```
