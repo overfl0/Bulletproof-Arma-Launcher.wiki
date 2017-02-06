@@ -93,4 +93,15 @@ On subsequent runs, the mods will be checked against metadata available offline:
 * Has any file's size changed
 * Is there any superfluous file based on the torrent file description
 
-If any of those conditions is met, the launcher will present you with an INSTALL button.
+If any of those conditions is met, the launcher will present you with an INSTALL button. When clicking INSTALL, the syncing process will begin:
+
+1. The torrent path is deducted from the metadata.json file: for example `http://my-awesome-launcher.com/torrents/@RHSAFRF-2017-01-20_1484870611.torrent`.
+  * The rule is: `<domain>`/`<torrents-path from config>`/`<full_name>`-`<torrent-timestamp>`.torrent
+  * `domain` and `torrents-path from config` are hardcoded in `launcher_config.py`
+  * `full_name` and `torrent-timestamp` are taken from the mod entry in `metadata.json`
+2. Download that `.torrent` file and store the torrent timestamp for future checks
+3. Download all the mods with BitTorrent, using the `.torrent` files
+4. Go through all the mods' directories and delete all the files not present in the `.torrent` file
+5. Save all the files' sizes and timestamps for future checks
+
+After all the synchronization process is done, the user is presented with the PLAY button to start the game.
