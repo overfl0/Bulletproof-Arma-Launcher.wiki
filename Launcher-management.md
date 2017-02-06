@@ -22,12 +22,35 @@ Copy `Bulletproof\src\launcher_config\config_select_sample.py` to `config_select
 ## Configure the launcher
 Copy `Bulletproof\src\launcher_config\config\launcher_config_sample.py` to `resources\yournamehere\launcher_configuration.py` and fill it accordingly.
 
+## Note on reusing assets from TacBF or Frontline
+While it is okay to use the layout and code for your launcher, we would like to ask you to change the graphics of the launcher if you plan to go public. What we mean by that is to change at least the background and the logo. More if possible.
+
+# Running and making changes to the launcher
+
 ## Run the launcher
 Run `src\launcher.py` from Eclipse/LiClipse/whatever you want to use.
 
-Use `build.bat` to build your launcher and create a working exe.
+Use `build.bat` to build your launcher and create a working exe. Use `build_all.bat` to create all the launchers at once.
 
 Note: You will have to have a working `devmode.conf` file for everything to work fine. See below for details.
 
-## Note on reusing assets from TacBF or Frontline
-While it is okay to use the layout and code for your launcher, we would like to ask you to change the graphics of the launcher if you plan to go public. What we mean by that is to change at least the background and the logo. More if possible.
+## devmode.conf
+`devmode.conf` is a json document that contains variables that will override the variables inside a working launcher (even when packed to an exe). This allows for customization and debugging of an already created launcher and is even used for creating torrents (enabling developer mode).
+
+For the file to be read and interpreted, `devmode.conf` has to be **located in the same directory as the exe file** if packed **or in the top directory** (above `src`) if used with `launcher.py`. Copy the `devmode_sample.conf` file and modify it accordingly.
+
+Most of the variables in devmode are "commented" in the sense that their name is prepended with a `#` effectively changing the key in the dictionary. To "uncomment" them, just remove the `#` character from the variable name.
+
+## Changes required to run the launcher in the VM
+
+### arma_path (devmode.conf)
+Unless you are planning to install Arma in the VM, set a fake path for the arma installation by changing the `arma_path` value. If Arma is not found, the launcher will refuse to run.
+
+### steam_executable (devmode.conf)
+Just like with Arma, the launcher will refuse to start if Steam is not installed. This can be a fake path.
+
+### Teamspeak
+Same as with Steam and Arma, the launcher will refuse to start if Steam is not installed. You can fake its installation by setting the `ts_*` variables (except ts_run_on_start which serves another purpose).
+
+* Note: The locations for the executable and installer are checked so you have to point to an existing file.
+* Note: **Do this only if your mods don't use TFAR!** If you will use TFAR in your mods, the launcher will attempt to install the `.ts3_plugin` file which **will fail if Teamspeak is not installed**.
