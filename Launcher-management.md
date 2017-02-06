@@ -66,8 +66,7 @@ To prevent that, you have to go to `TeamSpeak 3 Client\html` and rename `myteams
 
 After making all those changes, you should be good to go!
 
-# Creating and updating mods
-
+# Mod management
 ## File structure on the server
 Note: All those directories can be changed in `launcher_config.py` for your own launcher.
 
@@ -163,6 +162,26 @@ Most of those values should hopefully be be self-explanatory. Here are the value
 
 `servers->[]->teamspeak` - Address to the Teamspeak server to connect when connecting to this Arma 3 server. Overwrites the global `teamspeak value`.
 
-`mods` - List of mods required to play the game
+`mods` - List of mods required to play the game. Can be empty but it makes no sense :).
 
 `mods->[]->foldername` - Name of the top-level directory for the mod. All the mod files will be stored inside.
+
+## Creating and updating mods
+
+Note that if you don't want to impact users using the launcher at the moment you're updating, you can work on a temporary `metadata.json` file by setting a custom value of `metadata_path` the devmode file `devmode.conf` and then renaming the file on the server.
+
+### Creating a new metadata.json
+Just copy the minimal `metadata.json` from above and modify its values. There is no management interface for that (yet).
+
+### Adding new servers and modifying current servers
+As of now, you have to modify the file manually. There is no management interface for that (yet).
+Don't forget about commas between server entries but not at the end!
+
+### Adding new mods
+As of now, you have to modify the file semi-manually. There is no management interface for that (yet).
+Create a new entry for a mod, based on what is provided in the minimal metadata.json. Set `foldername` to the right directory name and ensure the mod files you want to upload are in the right sub-directory of the directory set in OPTIONS.
+Don't forget about commas between mods entries but not at the end!
+
+Then proceed as if you were updating the mods, below.
+
+### Updating mods
