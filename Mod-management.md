@@ -1,5 +1,5 @@
 # File structure on the server
-Note: All those directories can be changed in `launcher_config.py` for your own launcher.
+*Note: All those directories can be changed in `launcher_config.py` for your own launcher.*
 
 However, in general, the file structure on the server is as follows:
 ```
