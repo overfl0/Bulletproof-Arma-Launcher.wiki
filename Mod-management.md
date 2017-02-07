@@ -1,3 +1,11 @@
+# Server requirements
+
+You are going to need a server that has the following services running:
+
+* http server
+* ssh/sftp server
+* torrent client, the best would be one that can start/stop torrents as `.torrent` files are added and removed from a "watch" directory (tested with rtorrent)
+
 # File structure on the server
 *Note: All those directories can be changed in `launcher_config.py` for your own launcher.*
 
