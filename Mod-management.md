@@ -156,6 +156,6 @@ Once you're seeding, you can start the download on your server and/or seedboxes.
 ### TFAR special note
 There is a special hook for installing TFAR and TFAR-like mods.
 
-If **any** mod contains a file with the extension `.ts3_plugin`, that mod will be marked as TFAR-like and the launcher will install that plugin on each install and update (if the file has changed).
+If **any** mod contains a file with the `.ts3_plugin` extension, that mod will be marked as TFAR-like and the launcher will install that plugin after each install and update (if the file has changed).
 
 If you want your mod to have TFAR features, put a (valid) `.ts3_plugin` inside. Either copy that file from TFAR release page, or see Teamspeak documentation for how to package your own plugin.
