@@ -42,3 +42,11 @@ Right now, `master` is the branch that is not used for development, only for mer
 I'm considering switching to a `release` / `master` branch set (instead of `master` / `next` as it is now).
 
 *Note for development: the whole code is Python 2 but I'm considering the possibility to port everything to Python 3. I don't know yet if or when that would happen. Contact me if you are planning on making important changes to the code.*
+
+# Changing the UI
+The launcher is using Kivy as its graphical frontend.
+
+In order to change the UI, modify files at `resources\<yourlauncher>\kv\*`.
+You can learn more about the Kivy language [on this page](https://kivy.org/docs/api-kivy.lang.html) and [this page as well](https://kivy.org/docs/guide/lang.html).
+
+If you're making more intrusive changes, please make them so they can be pushed to upstream and incorporated in the main launcher.
