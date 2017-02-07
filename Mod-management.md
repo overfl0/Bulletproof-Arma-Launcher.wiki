@@ -5,6 +5,7 @@ You are going to need a server that has the following services running:
 * http server
 * ssh/sftp server
 * torrent client, the best would be one that can start/stop torrents as `.torrent` files are added and removed from a "watch" directory (tested with rtorrent)
+* *(optional)* private torrent tracker (you can use a public tracker but they pick new torrents with a delay, which slows down the mod updating process considerably so it is recommended to have your own)
 
 # File structure on the server
 *Note: All those directories can be changed in `launcher_config.py` for your own launcher.*
@@ -147,6 +148,6 @@ Hopefully the steps below will eventually be merged to one and only step: "Click
 4. Check the confirmation box and confirm you want to upload the files. The launcher will then delete the old `.torrent` files of old mods, wait `server_torrent_delay` seconds and upload new `.torrent` files and, finally, update the metadata file with the right timestamps.
 5. Restart the launcher, click INSTALL. This will start the syncing process, realize you have all the files and turn you into a torrent seeder that upload data.
 
-Once you're seeding, you can start the download on your server and/or seedboxes. You are recommended to setup an rtorrent installation that will watch for new `.torrent` files and start downloading automatically (and remove [not stop!] torrents that have had `.torrent` files deleted).
+Once you're seeding, you can start the download on your server and/or seedboxes. It is recommended to setup an rtorrent installation that will watch for new `.torrent` files and start downloading automatically (and remove [not stop!] torrents that have had `.torrent` files deleted).
 
-*Note: Depending on the torrent tracker (that's why you are recommended to have you private tracker set up) the tracker may take some time (up to a minute) to register the new torrent. You should refresh your torrent connection on your seedboxes if the upload is not starting within the first 20 seconds (Ctrl+T in single torrent view in rtorrent).*
+*Note: Depending on the torrent tracker (that's why it is recommended to have your private tracker set up) the tracker may take some time (up to a minute) to register the new torrent. You should refresh your torrent connection on your seedboxes if the upload is not starting within the first 20 seconds (Ctrl+T in single torrent view in rtorrent).*
