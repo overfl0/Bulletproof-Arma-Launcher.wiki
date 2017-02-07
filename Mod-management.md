@@ -4,7 +4,7 @@ You are going to need a server that has the following services running:
 
 * http server
 * ssh/sftp server
-* torrent client, the best would be one that can start/stop torrents as `.torrent` files are added and removed from a "watch" directory (tested with rtorrent)
+* torrent client, the best would be one that can start/remove (not only stop!) torrents as `.torrent` files are added and removed from a "watch" directory (tested with rtorrent)
 * *(optional)* private torrent tracker (you can use a public tracker but they pick new torrents with a delay, which slows down the mod updating process considerably so it is recommended to have your own)
 
 # File structure on the server
