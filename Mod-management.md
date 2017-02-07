@@ -20,6 +20,34 @@ www/mods/                                           # <- Directory containing th
 www/mods/@RHSAFRF                                   # <- All files for @RHSAFRF (this path is declared in the torrent)
 ```
 
+# Torrent client
+You are expected to have a torrent client on the server to push your data to the clients.
+
+Rtorrent has been tested and works well. Here is a sample minimal configuration (`.rtorrent.rc`) that is known to be working:
+```
+max_downloads_global = 2
+
+# Watch a directory for new torrents, and stop those that have been
+# deleted.
+schedule = watch_directory,5,5,load_start=/<yourhomedirectory>/www/torrents/*.torrent
+#schedule = tied_directory,6,5,start_tied=
+schedule = untied_directory,7,5,remove_untied=
+
+# Default session directory. Make sure you don't run multiple instance
+# of rtorrent using the same session directory. Perhaps using a
+# relative path?
+session = /<yourhomedirectory>/.rtorrent
+
+# Periodically save session data
+schedule = session_save,240,300,session_save=
+
+directory = /<yourhomedirectory>/www/mods
+```
+
+_Note: As of now, the torrent client is expected to start downloads when `.torrent` files are added to the watch directory and **delete** those downloads from the session when the `.torrent` files are removed. If it only stops them, it's going to be a mess after a few downloads._
+
+_Note: The torrent client is **not** expected to remove those `.torrent` files itself - just watch them. Deluge seems to be removing them and will prevent the launcher clients to retrieve them, unless you copy them manually; but the whole launcher is about automation..._
+
 # Launcher modus operandi
 The first thing the launcher does after start is to retrieve the `metadata.json` file from the server.
 This file contains information about all the available and required mods, all the servers, everything.
