@@ -152,3 +152,10 @@ Hopefully the steps below will eventually be merged to one and only step: "Click
 Once you're seeding, you can start the download on your server and/or seedboxes. It is recommended to setup an rtorrent installation that will watch for new `.torrent` files and start downloading automatically (and remove [not stop!] torrents that have had `.torrent` files deleted).
 
 *Note: Depending on the torrent tracker (that's why it is recommended to have your private tracker set up) the tracker may take some time (up to a minute) to register the new torrent. You should refresh your torrent connection on your seedboxes if the upload is not starting within the first 20 seconds (Ctrl+T in single torrent view in rtorrent).*
+
+### TFAR special note
+There is a special hook for installing TFAR and TFAR-like mods.
+
+If **any** mod contains a file with the extension `.ts3_plugin`, that mod will be marked as TFAR-like and the launcher will install that plugin on each install and update (if the file has changed).
+
+If you want your mod to have TFAR features, put a (valid) `.ts3_plugin` inside. Either copy that file from TFAR release page, or see Teamspeak documentation for how to package your own plugin.
