@@ -142,11 +142,12 @@ Note: As of now, due to a bug, you cannot make an auto-update of a launcher that
 
 Hopefully the steps below will eventually be merged to one and only step: "Click CREATE and follow instructions". This is my goal, actually.
 
-1. Ensure all the mods you **DO NOT** want to update are up to date. For this, run the launcher once and and click INSTALL if visible (does not apply if it's your very first time adding mods and no mods are on the server yet). The PLAY button should be visible when running the launcher.
-2. Ensure all the mods to be updated are present in the right directories and are all in a subdirectory of the directory set in OPTIONS.
-3. Run the launcher and click CREATE. The launcher will then create new torrents of every mod that has changed in relation to cached data. New mods are considered as changed.
-4. Check the confirmation box and confirm you want to upload the files. The launcher will then delete the old `.torrent` files of old mods, wait `server_torrent_delay` seconds and upload new `.torrent` files and, finally, update the metadata file with the right timestamps.
-5. Restart the launcher, click INSTALL. This will start the syncing process, realize you have all the files and turn you into a torrent seeder that upload data.
+0&#46; Ensure all the mods you **DO NOT** want to update are up to date. For this, run the launcher once and and click INSTALL if visible (does not apply if it's your very first time adding mods and no mods are on the server yet). The PLAY button should be visible when running the launcher. Close the launcher.
+
+1. Ensure all the mods to be updated are present in the right directories and are all in a subdirectory of the directory set in OPTIONS.
+2. Run the launcher and click CREATE. The launcher will then create new torrents of every mod that has changed in relation to cached data. New mods are considered as changed.
+3. Check the confirmation box and confirm you want to upload the files. The launcher will then delete the old `.torrent` files of old mods, wait `server_torrent_delay` seconds and upload new `.torrent` files and, finally, update the metadata file with the right timestamps.
+4. Restart the launcher, click INSTALL. This will start the syncing process, realize you have all the files and turn you into a torrent seeder that upload data.
 
 Once you're seeding, you can start the download on your server and/or seedboxes. It is recommended to setup an rtorrent installation that will watch for new `.torrent` files and start downloading automatically (and remove [not stop!] torrents that have had `.torrent` files deleted).
 
