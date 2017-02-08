@@ -157,8 +157,6 @@ Then proceed as if you were updating the mods, below.
 
 ## Updating mods
 
-Note: As of now, due to a bug, you cannot make an auto-update of a launcher that is a signed executable. This applies to Frontline and TacBF as they are using signed executables. If you don't own any code signing certificate, you can safely ignore this notice.
-
 ### Preparing for the mod update
 
 * Open [[devmode.conf|Running-and-making-changes-to-the-launcher#devmodeconf]] and set `create_torrents` to `true`.
