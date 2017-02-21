@@ -250,3 +250,13 @@ There is a special hook for installing TFAR and TFAR-like mods.
 If **any** mod contains a file with the `.ts3_plugin` extension, that mod will be marked as TFAR-like and the launcher will install that plugin after each install and update (if the file has changed).
 
 If you want your mod to have TFAR features, put a (valid) `.ts3_plugin` inside. Either copy that file from TFAR release page, or see Teamspeak documentation for how to package your own plugin.
+
+## Updating checklist (TL;DR)
+
+*Note: if you skipped the paragraph above about updating to save yourself 3 minutes of your life and then you mess this up, that's your problem and you're on your own!*
+
+1. Disable seeding in the launcher.
+2. Put the updated versions of the mods (and/or the new launcher) in the right directories.
+3. Run the launcher, click CREATE (the INSTALL button should be visible but don't click it!).
+4. Look at the popup and **verify** that you only want to update the mods listed. Click OK.
+5. Restart the launcher and enable seeding to upload the bulk of the data to the server.
