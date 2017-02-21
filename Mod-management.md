@@ -170,7 +170,8 @@ The most common operation - updating of the mods - has been automated. The other
 Just copy the minimal `metadata.json` from above and modify its values. There is no management interface for that (yet).
 
 ### Creating the launcher autoupdate entry
-This is somewhat trickier because that directory is normally hidden to prevent regular users from messing its contents. In the future, this should be automated.
+This is somewhat trickier because that directory is normally hidden to prevent regular users from messing its contents.
+In the future, this should be automated. Creting that entry is only a one-time task.
 
 1. Go to: C:\\Users\\`yourusername`\\AppData\\Local\\`settings_directory`
 2. Create the directory that you specified in metadata.json in `launcher->foldername`
@@ -182,7 +183,7 @@ C:\\Users\\`yourusername`\\AppData\\Local\\`settings_directory`\\`foldername`\\`
 For example: 
 `C:\Users\Peter\AppData\Local\MyAwesomeLauncher\awesomelauncher_autoupdate\AwesomeLauncher.exe`
 
-Legend:
+*Legend:*
 * `yourusername` - Your windows username.
 * `settings_directory` - set in launcher_config.py
 * `foldername` - set in metadata.json
@@ -224,6 +225,24 @@ Hopefully the steps below will eventually be merged to one and only step: "Click
 Once you're seeding, you can start the download on your server and/or seedboxes. It is recommended to setup an rtorrent installation that will watch for new `.torrent` files and start downloading automatically (and remove [not stop!] torrents that have had `.torrent` files deleted).
 
 *Note: Depending on the torrent tracker (that's why it is recommended to have your private tracker set up) the tracker may take some time (up to a minute) to register the new torrent. You should refresh your torrent connection on your seedboxes if the upload is not starting within the first 20 seconds (Ctrl+T in single torrent view in rtorrent).*
+
+### Uploading the launcher self-update
+As mentioned earlier, the launcher is located in a separate directory, to prevent regular users from messing things up (this is only a download location, it does not impact anything else).
+
+0&#46; **Disable seeding** in the launcher, otherwise your new launcher will get overwritten by the old one before you are able to create the torrent (while seeding).
+
+1. Go to: C:\\Users\\`yourusername`\\AppData\\Local\\`settings_directory`\\`foldername`
+2. Put your updated launcher executable in there.
+3. Do the update, the usual way
+
+Example path: 
+`C:\Users\Peter\AppData\Local\MyAwesomeLauncher\awesomelauncher_autoupdate\AwesomeLauncher.exe`
+
+*Legend:*
+* `yourusername` - Your windows username.
+* `settings_directory` - set in launcher_config.py
+* `foldername` - set in metadata.json
+* `launcher_executable` - set in launcher_config.py
 
 ### TFAR special note
 There is a special hook for installing TFAR and TFAR-like mods.
