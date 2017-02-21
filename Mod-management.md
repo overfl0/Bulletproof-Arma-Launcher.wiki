@@ -154,7 +154,9 @@ Most of those values should hopefully be be self-explanatory. Here are the value
 
 `servers->[]->teamspeak` - Address to the Teamspeak server to connect when connecting to this Arma 3 server. Overwrites the global `teamspeak value`.
 
-`mods` - List of mods required to play the game. Can be empty but it makes no sense :).
+`servers->[]->mods` - Per server mods that will be *added* to the global mods list if the player has selected this server. The syntax is the same as with `mods` below.
+
+`mods` - List of mods required to play the game. Can be empty but it makes no sense :) (unless you have per-server mods set up).
 
 `mods->[]->foldername` - Name of the top-level directory for the mod. All the mod files will be stored inside.
 
