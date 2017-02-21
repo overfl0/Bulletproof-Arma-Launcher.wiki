@@ -169,6 +169,25 @@ The most common operation - updating of the mods - has been automated. The other
 ## Creating a new metadata.json
 Just copy the minimal `metadata.json` from above and modify its values. There is no management interface for that (yet).
 
+### Creating the launcher autoupdate entry
+This is somewhat trickier because that directory is normally hidden to prevent regular users from messing its contents. In the future, this should be automated.
+
+1. Go to: C:\\Users\\`yourusername`\\AppData\\Local\\`settings_directory`
+2. Create the directory that you specified in metadata.json in `launcher->foldername`
+3. Put your launcher executable in there.
+
+Your path should look like this:
+C:\\Users\\`yourusername`\\AppData\\Local\\`settings_directory`\\`foldername`\\`launcher_executable`.exe
+
+For example: 
+`C:\Users\Peter\AppData\Local\MyAwesomeLauncher\awesomelauncher_autoupdate\AwesomeLauncher.exe`
+
+Legend:
+* `yourusername` - Your windows username.
+* `settings_directory` - set in launcher_config.py
+* `foldername` - set in metadata.json
+* `launcher_executable` - set in launcher_config.py
+
 ## Adding new servers and modifying current servers
 As of now, you have to modify the file manually. There is no management interface for that (yet).
 Don't forget about commas between server entries but not at the end!
