@@ -98,7 +98,7 @@ Minimal metadata.json:
             "ip": "1.2.3.4",
             "port": "1234",
             "password": "hackme",
-            "teamspeak": "1.2.3.4:1234",
+            "teamspeak": "1.2.3.4:1234"
         }
     ],
 
@@ -112,6 +112,31 @@ Minimal metadata.json:
     ]
 }
 ```
+
+You can also have per-server mods:
+
+```
+    "servers":
+    [
+        {
+            "name": "My awesome Server",
+            "ip": "1.2.3.4",
+            "port": "1234",
+            "password": "hackme",
+            "teamspeak": "1.2.3.4:1234",
+            "mods":
+            [
+                {
+                    "full_name": "My Little Pony Mod",
+                    "foldername": "@LittlePony",
+                    "torrent-timestamp": "2017-01-20_1484870611"
+                }
+            ]
+        }
+    ],
+```
+
+Using per-server mods allows you to have a lightly modded server with a minimal amount of mods and another, highly modded server, where you can go crazy and add all mods you want. The players will only download the mods required to play **on the server they selected**.
 
 ## Explanation of the values
 
