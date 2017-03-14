@@ -1,3 +1,10 @@
+## I am already connected to a TS server but it connects me a second time when I click PLAY
+Your ClientQuery TS plugin is disabled.
+
+Open Teamspeak and go to `Tools->Options->Addons` (->Plugins) and ensure the button next to `ClientQuery` says `Enabled`.
+
+Normally, this plugin should be enabled by default, but sometimes people misclick it and accidentally disable it. When the  ClientQuery plugin is disabled, the launcher cannot verify if you are connected to the right TS server so it assumes that you're not and opens a new connection.
+
 ## I click play and it loads up Teamspeak but does not run Arma
 This is an issue that happens on some systems when Steam is already running. The amount of people experiencing this issue is very low but if it happens on your system, it will happen every time. It's a bug, obviously, but we are unable to reproduce that problem ourselves which, in turn, prevents us from even trying to fix it.
 
