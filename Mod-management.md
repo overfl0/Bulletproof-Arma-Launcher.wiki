@@ -98,6 +98,7 @@ Minimal metadata.json:
             "ip": "1.2.3.4",
             "port": "1234",
             "password": "hackme",
+            "battleye": true,
             "teamspeak": "1.2.3.4:1234"
         }
     ],
@@ -107,6 +108,7 @@ Minimal metadata.json:
         {
             "full_name": "RHSAFRF",
             "foldername": "@RHSAFRF",
+            "optional": false,
             "torrent-timestamp": "2017-01-20_1484870611"
         }
     ]
@@ -150,6 +152,8 @@ Most of those values should hopefully be be self-explanatory. Here are the value
 
 `servers` - List of servers to connect to. The ||| button will show a full list. Clicking PLAY will connect to the first server from the list.
 
+`servers->[]->battleye - *(Optional)* connecting to the server will first run battleye on the user's machine. Turned on by default.
+
 `servers->[]->password` - *(Optional)* The password for the server. Yes. Plaintext :).
 
 `servers->[]->teamspeak` - Address to the Teamspeak server to connect when connecting to this Arma 3 server. Overwrites the global `teamspeak value`.
@@ -159,6 +163,8 @@ Most of those values should hopefully be be self-explanatory. Here are the value
 `mods` - List of mods required to play the game. Can be empty but it makes no sense :) (unless you have per-server mods set up).
 
 `mods->[]->foldername` - Name of the top-level directory for the mod. All the mod files will be stored inside.
+
+`mods->[]->optional` - *(Optional)* The mod will be marked as optional and users will have possibility to enable it in the OPTIONS screen. Optional mods are turned off by default and are *not* downloaded unless the user says so.
 
 # Creating and updating mods
 
