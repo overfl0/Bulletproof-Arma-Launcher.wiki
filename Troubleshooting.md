@@ -12,6 +12,10 @@ A workaround is to ensure that Steam is **not** running prior to clicking PLAY.
 
 If you can help with fixing the problem, [contact us!](https://github.com/overfl0/Bulletproof-Arma-Launcher/issues)
 
+## GL: Minimum required OpenGL version (2.0) NOT found!
+
+[Due to the way RDP handles OpenGL applications](https://www.opengl.org/discussion_boards/showthread.php/198132-OpenGL-and-Microsoft-Remote-Desktop) (tries to tunnel the OpenGL commands to your local computer), you can't run the launcher through Remote Desktop. Try running it with VNC, instead. An already running executable is fine. You just can't start it while using RDP.
+
 ## I have another problem not mentioned here
 [Report it on github!](https://github.com/overfl0/Bulletproof-Arma-Launcher/issues)
 
