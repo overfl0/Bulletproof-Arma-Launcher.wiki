@@ -27,14 +27,6 @@ Same as with Steam and Arma, the launcher will refuse to start if Teamspeak is n
 
 _Note: **Do this only if your mods don't use TFAR!** If you will use TFAR in your mods, the launcher will attempt to install the `.ts3_plugin` file which **will fail if Teamspeak is not installed**._
 
-## Installing real Teamspeak
-With Teamspeak 3.1 and above, there is a bug with VirtualBox that crashes the entire VM (sic!) if Teamspeak opens their web window.
-
-To prevent that, you have to go to `TeamSpeak 3 Client\html` and rename `myteamspeak_intro` directory to anything else after installing Teamspeak and **before ever running it!**
-
-
-After making all those changes, you should be good to go!
-
 # Making changes to the launcher python code
 Right now, `master` is the branch that is not used for development, only for merging code for releases.
 `next` is used for development and contains "stable" improvements that will be merged to master in the next release.
