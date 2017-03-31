@@ -81,6 +81,7 @@ Minimal metadata.json:
 ```
 {
     "protocol": "1.0",
+    "refresh": 600,
     "launcher":
     {
         "full_name": "My Awesome Launcher",
@@ -126,6 +127,7 @@ You can also have per-server mods:
             "port": "1234",
             "password": "hackme",
             "teamspeak": "1.2.3.4:1234",
+            "background": "http://optional.background.image.com/path",
             "mods":
             [
                 {
@@ -146,6 +148,8 @@ Most of those values should hopefully be be self-explanatory. Here are the value
 
 `protocol` - If it ever changes, the users will get a popup saying they have to download the launcher manually. Used as a last chance fallback when something big has been messed up and the autoupdate mechanism does not work. Never used in the last 2 years :).
 
+`refresh` - *(Optional)* 10 minutes by default. Time (in seconds) after which the launcher will fetch the `metadata.json` file again and check if it has not changed. If it has changed, the launcher will restart what it was doing, but with new metadata. Useful if you have players that want to seed 24/7 or if you make last minute changes, while players are already downloading data. If you want to effectively disable this feature, set this value to a few hundred thousands :).
+
 `launcher` - Section for describing the latest version of the launcher. `version` is compared with the local launcher version. If it is higher than the local value, an autoupdate is requested (UPGRADE button shown). `foldername` is the same values as with the mods below.
 
 `teamspeak` - *(Optional)* Address to the Teamspeak server to connect when clicking play. If not present, will not connect to TS.
@@ -157,6 +161,8 @@ Most of those values should hopefully be be self-explanatory. Here are the value
 `servers->[]->password` - *(Optional)* The password for the server. Yes. Plaintext :).
 
 `servers->[]->teamspeak` - Address to the Teamspeak server to connect when connecting to this Arma 3 server. Overwrites the global `teamspeak value`.
+
+`servers->[]->background` - *(Optional)* The background image of the launcher while a particular server is selected. Remember that those images are cached!!! If you want to submit another image, you *have* to use another url, otherwise some players will have the newest image while other will have the old version. If no background are present (or the image is invalid) the default background will be shown. If the image is invalid, the launcher will try to download that image each time the server is selected (in the hopes, the image has been fixed).
 
 `servers->[]->mods` - Per server mods that will be *added* to the global mods list if the player has selected this server. The syntax is the same as with `mods` below.
 
