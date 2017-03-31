@@ -232,11 +232,12 @@ Hopefully the steps below will eventually be merged to one and only step: "Click
 1. Ensure all the mods to be updated are present in the right directories and are all in a subdirectory of the directory set in OPTIONS.
 2. Run the launcher and click CREATE. The launcher will then create new torrents of every mod that has changed in relation to cached data. New mods are considered as changed.
 3. Check the confirmation box and confirm you want to upload the files. The launcher will then delete the old `.torrent` files of old mods, wait `server_torrent_delay` seconds and upload new `.torrent` files and, finally, update the metadata file with the right timestamps.
-4. Restart the launcher, click INSTALL. This will start the syncing process, realize you have all the files and turn you into a torrent seeder that upload data.
 
 Once you're seeding, you can start the download on your server and/or seedboxes. It is recommended to setup an rtorrent installation that will watch for new `.torrent` files and start downloading automatically (and remove [not stop!] torrents that have had `.torrent` files deleted).
 
 *Note: Depending on the torrent tracker (that's why it is recommended to have your private tracker set up) the tracker may take some time (up to a minute) to register the new torrent. You should refresh your torrent connection on your seedboxes if the upload is not starting within the first 20 seconds (Ctrl+T in single torrent view in rtorrent).*
+
+*Note: If you want to prevent uploading data to regular peers, and want to only upload data to the seedbox IP, set that IP in `devmode.conf` using the `ip_whitelist` variable.
 
 ### Uploading the launcher self-update
 As mentioned earlier, the launcher is located in a separate directory, to prevent regular users from messing things up (this is only a download location, it does not impact anything else).
@@ -271,4 +272,3 @@ If you want your mod to have TFAR features, put a (valid) `.ts3_plugin` inside. 
 2. Put the updated versions of the mods (and/or the new launcher) in the right directories.
 3. Run the launcher, click CREATE (the INSTALL button should be visible but don't click it!).
 4. Look at the popup and **verify** that you only want to update the mods listed. Click OK.
-5. Restart the launcher and enable seeding to upload the bulk of the data to the server.
