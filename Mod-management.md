@@ -156,7 +156,7 @@ Most of those values should hopefully be be self-explanatory. Here are the value
 
 `servers` - List of servers to connect to. The ||| button will show a full list. Clicking PLAY will connect to the first server from the list.
 
-`servers->[]->battleye - *(Optional)* connecting to the server will first run battleye on the user's machine. Turned on by default.
+`servers->[]->battleye` - *(Optional)* connecting to the server will first run battleye on the user's machine. Turned on by default.
 
 `servers->[]->password` - *(Optional)* The password for the server. Yes. Plaintext :).
 
