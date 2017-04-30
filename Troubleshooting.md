@@ -38,12 +38,27 @@ Open Teamspeak and go to `Tools->Options->Addons` (->Plugins) and ensure the but
 Normally, this plugin should be enabled by default, but sometimes people misclick it and accidentally disable it. When the  ClientQuery plugin is disabled, the launcher cannot verify if you are connected to the right TS server so it assumes that you're not and opens a new connection.
 
 ## I click play and it loads up Teamspeak but does not run Arma
-This is an issue that happens on some systems when Steam is already running. The amount of people experiencing this issue is very low but if it happens on your system, it will happen every time. It's a bug, obviously, but we are unable to reproduce that problem ourselves which, in turn, prevents us from even trying to fix it.
+### Restart Steam and try again.
+If that doesn't help, keep reading below.
 
-A workaround is to ensure that Steam is **not** running prior to clicking PLAY.
+### Turn off Steam and try again
+**DO NOT** run Steam yourself. Let the launcher do it.
 
-If you can help with fixing the problem, [contact us!](https://github.com/overfl0/Bulletproof-Arma-Launcher/issues)
+If that doesn't help, keep reading below.
+### Ensure your Task Force Arma 3 Radio plugin for TeamSpeak is enabled
 
+Open Teamspeak and do:
+`Tools -> Options -> Addons -> Plugins`
+
+Ensure it says `Enabled` next to the Task Force Arma 3 Radio entry.
+Reload your plugin by clicking `Reload` and try again.
+
+If that still doesn't help, uninstall the TFR plugin and let the launcher reinstall it. Keep reading below:
+
+### Uninstall the TFR plugin
+* Open the `C:\Users\<username>\AppData\Roaming\TS3Client\plugins` directory. Replace `<username>` with your username.
+* Physically delete `task_force_radio_win*.dll` files.
+* Restart the launcher and click INSTALL.
 ## GL: Minimum required OpenGL version (2.0) NOT found!
 
 [Due to the way RDP handles OpenGL applications](https://www.opengl.org/discussion_boards/showthread.php/198132-OpenGL-and-Microsoft-Remote-Desktop) (tries to tunnel the OpenGL commands to your local computer), you can't run the launcher through Remote Desktop. Try running it with VNC, instead. An already running executable is fine. You just can't start it while using RDP.
