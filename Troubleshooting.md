@@ -48,7 +48,7 @@ If that doesn't help, keep reading below.
 **DO NOT** run Steam yourself. Let the launcher do it.
 
 If that doesn't help, keep reading below.
-### Ensure your Task Force Arma 3 Radio plugin for TeamSpeak is enabled
+### Ensure your Task Force Arma 3 Radio plugin for TeamSpeak is enabled and try again
 
 Open Teamspeak and do:
 `Tools -> Options -> Addons -> Plugins`
@@ -56,9 +56,10 @@ Open Teamspeak and do:
 Ensure it says `Enabled` next to the Task Force Arma 3 Radio entry.
 Reload your plugin by clicking `Reload` and try again.
 
-If that still doesn't help, uninstall the TFR plugin and let the launcher reinstall it. Keep reading below:
-
 ### Uninstall the TFR plugin
+
+If that still doesn't help, uninstall the TFR plugin and let the launcher reinstall it.
+
 * Open the `C:\Users\<username>\AppData\Roaming\TS3Client\plugins` directory. Replace `<username>` with your username.
 * Physically delete `task_force_radio_win*.dll` files.
 * Restart the launcher and click INSTALL.
