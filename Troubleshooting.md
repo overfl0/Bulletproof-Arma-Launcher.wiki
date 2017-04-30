@@ -1,4 +1,6 @@
 # General notes
+In case of ANY problems:
+
 * Turn off all other programs that are not needed and could interfere with both the launcher or Arma (some programs mess with the memory of other processes)
 * Restart your PC (yes, this DOES fix some problems for people!)
 * Restart the launcher and check if the problem occurs every time or just once
@@ -6,6 +8,14 @@
 The **ONLY** program needed should be the launcher. It will launch everything else that is needed (Steam, Teamspeak, Arma).
 
 Still not working? Read on below...
+
+# Questions
+## Where is the launcher installed?
+The launcher is not *installed* :).
+It is just an executable that doesn't need installation. If you're wondering where it went, it's probably in your browser's `Downloads` folder.
+
+Open your browser and press `Ctrl+j` to open the downloads window and then copy/move the executable to your preferred location.
+If it's not in the list, download the launcher again and select "Save As" instead of "Run", this time.
 
 # Issues
 ## The launcher crashes
