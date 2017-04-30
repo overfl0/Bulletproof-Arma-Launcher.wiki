@@ -18,6 +18,11 @@ Open your browser and press `Ctrl+j` to open the downloads window and then copy/
 
 If it's not in the list, download the launcher again and select "Save As" instead of "Run", this time.
 
+## What is the teamspeak channel password?
+You don't need to know any password for that channel.
+
+Just start the game and connect to the server. You will be moved to the correct channel automatically, once you are in-game.
+
 # Issues
 ## The launcher crashes
 Restart your PC. Turn off ALL other programs that are not needed and could interfere with both the launcher or Arma.
