@@ -1,3 +1,19 @@
+# General notes
+* Turn off all other programs that are not needed and could interfere with both the launcher or Arma (some programs mess with the memory of other processes)
+* Restart your PC (yes, this DOES fix some problems for people!)
+* Restart the launcher and check if the problem occurs every time or just once
+
+The **ONLY** program needed should be the launcher. It will launch everything else that is needed (Steam, Teamspeak, Arma).
+
+Still not working? Read on below...
+
+# Issues
+## The launcher crashes
+Restart your PC. Turn off ALL other programs that are not needed and could interfere with both the launcher or Arma.
+
+The **ONLY** program needed should be the launcher. It will launch everything else that is needed (Steam, Teamspeak, Arma).
+
+
 ## I am already connected to a TS server but it connects me a second time when I click PLAY
 Your ClientQuery TS plugin is disabled.
 
