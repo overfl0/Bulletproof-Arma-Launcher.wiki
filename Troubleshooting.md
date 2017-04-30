@@ -24,6 +24,9 @@ You don't need to know any password for that channel.
 Just start the game and connect to the server. You will be moved to the correct channel automatically, once you are in-game.
 
 # Issues
+## The launcher doesn't work and shows me a message. I need help!
+Do what it says on the message.
+
 ## The launcher crashes
 Restart your PC. Turn off ALL other programs that are not needed and could interfere with both the launcher or Arma.
 
