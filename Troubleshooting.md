@@ -32,6 +32,12 @@ Restart your PC. Turn off ALL other programs that are not needed and could inter
 
 The **ONLY** program needed should be the launcher. It will launch everything else that is needed (Steam, Teamspeak, Arma).
 
+## It says it cannot find my Teamspeak installation
+Long story short, reinstalling Teamspeak fixes the issue in 100% of the cases.
+
+The reason for this error is that you're missing some entries in Windows registry that are created when Teamspeak is installed (that point to TS installation location or to the TS plugin installer executable location) or you have moved your installation manually after installing it somewhere.
+
+Note: We're using the same way of locating TS as the official TS ClientQuery plugin. So even TS developers expect you to have those registry entries present.
 
 ## I am already connected to a TS server but it connects me a second time when I click PLAY
 Your ClientQuery TS plugin is disabled.
