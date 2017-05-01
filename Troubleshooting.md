@@ -32,6 +32,9 @@ Restart your PC. Turn off ALL other programs that are not needed and could inter
 
 The **ONLY** program needed should be the launcher. It will launch everything else that is needed (Steam, Teamspeak, Arma).
 
+## Teamspeak put me in a channel where everyone is muted. I can't talk
+That's how TFR works. Just start the game and connect to the server. You will be moved to the correct channel automatically, once you are in-game.
+
 ## It says it cannot find my Teamspeak installation
 Long story short, reinstalling Teamspeak fixes the issue in 100% of the cases.
 
