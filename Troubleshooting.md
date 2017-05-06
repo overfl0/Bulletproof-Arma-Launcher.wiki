@@ -28,6 +28,8 @@ Just start the game and connect to the server. You will be moved to the correct 
 Do what it says on the message.
 
 ## The launcher crashes
+Update your GPU drivers. There have been known cases when doing this fixed the problem.
+
 Restart your PC. Turn off ALL other programs that are not needed and could interfere with both the launcher or Arma.
 
 The **ONLY** program needed should be the launcher. It will launch everything else that is needed (Steam, Teamspeak, Arma).
