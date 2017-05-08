@@ -45,7 +45,9 @@ The reason for this error is that you're missing some entries in Windows registr
 Note: We're using the same way of locating TS as the official TS ClientQuery plugin. So even TS developers expect you to have those registry entries present.
 
 ## I am already connected to a TS server but it connects me a second time when I click PLAY
-Your ClientQuery TS plugin is disabled.
+Your ClientQuery TS plugin is disabled or you're not connecting to the official address of the teamspeak server. The server can have several urls and only one, the official one, is supported and detected by the launcher. Check what address you're using and if it's the right one.
+
+To fix the ClientQuery plugin issue do the following:
 
 Open Teamspeak and go to `Tools->Options->Addons` (->Plugins) and ensure the button next to `ClientQuery` says `Enabled`.
 
@@ -74,6 +76,19 @@ If that still doesn't help, uninstall the TFR plugin and let the launcher reinst
 * Open the `C:\Users\<username>\AppData\Roaming\TS3Client\plugins` directory. Replace `<username>` with your username.
 * Physically delete `task_force_radio_win*.dll` files.
 * Restart the launcher and click INSTALL.
+
+## I click play and it does not run Arma
+### Restart Steam and try again.
+If that doesn't help, keep reading below.
+
+### Turn off Steam and try again
+**DO NOT** run Steam yourself. Let the launcher do it.
+
+### Check if Arma is not running in the background
+Do ctrl+alt+del and open the task manager. Then, see if you can see `Arma3.exe` or `Arma3_x64.exe` in the processes list.
+
+If it is there it means that the launcher launched Arma successfully but Arma itself seems to have a bug. You can try killing the process in the task manager and retrying.
+
 ## GL: Minimum required OpenGL version (2.0) NOT found!
 
 [Due to the way RDP handles OpenGL applications](https://www.opengl.org/discussion_boards/showthread.php/198132-OpenGL-and-Microsoft-Remote-Desktop) (tries to tunnel the OpenGL commands to your local computer), you can't run the launcher through Remote Desktop. Try running it with VNC, instead. An already running executable is fine. You just can't start it while using RDP.
