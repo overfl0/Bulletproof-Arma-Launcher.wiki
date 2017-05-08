@@ -1,3 +1,29 @@
+Table of Contents
+=================
+
+   * [General notes](#general-notes)
+   * [Questions](#questions)
+      * [Where is the launcher installed?](#where-is-the-launcher-installed)
+      * [What is the teamspeak channel password?](#what-is-the-teamspeak-channel-password)
+   * [Launcher Issues](#launcher-issues)
+      * [The launcher doesn't work and shows me a message. I need help!](#the-launcher-doesnt-work-and-shows-me-a-message-i-need-help)
+      * [The launcher crashes](#the-launcher-crashes)
+      * [GL: Minimum required OpenGL version (2.0) NOT found!](#gl-minimum-required-opengl-version-20-not-found)
+   * [Teamspeak issues](#teamspeak-issues)
+      * [Teamspeak put me in a channel where everyone is muted. I'm not playing yet and I can't talk](#teamspeak-put-me-in-a-channel-where-everyone-is-muted-im-not-playing-yet-and-i-cant-talk)
+      * [I'm playing now but I can't hear anyone (and no one can hear me)](#im-playing-now-but-i-cant-hear-anyone-and-no-one-can-hear-me)
+         * [Ensure your Task Force Arma 3 Radio plugin for TeamSpeak is enabled and try again](#ensure-your-task-force-arma-3-radio-plugin-for-teamspeak-is-enabled-and-try-again)
+         * [Uninstall the TFR plugin](#uninstall-the-tfr-plugin)
+      * [It says it cannot find my Teamspeak installation](#it-says-it-cannot-find-my-teamspeak-installation)
+      * [I am already connected to a TS server but it connects me a second time when I click PLAY](#i-am-already-connected-to-a-ts-server-but-it-connects-me-a-second-time-when-i-click-play)
+   * [Arma issues](#arma-issues)
+      * [I click play and Arma is not started (and Teamspeak is started)](#i-click-play-and-arma-is-not-started-and-teamspeak-is-started)
+         * [Restart Steam and try again.](#restart-steam-and-try-again)
+         * [Turn off Steam and try again](#turn-off-steam-and-try-again)
+         * [Check if Arma is not running in the background](#check-if-arma-is-not-running-in-the-background)
+   * [I have another problem not mentioned here](#i-have-another-problem-not-mentioned-here)
+
+
 # General notes
 In case of ANY problems:
 
