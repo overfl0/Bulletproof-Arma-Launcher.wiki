@@ -23,9 +23,10 @@ You don't need to know any password for that channel.
 
 Just start the game and connect to the server. You will be moved to the correct channel automatically, once you are in-game.
 
-# Issues
+# Launcher Issues
 ## The launcher doesn't work and shows me a message. I need help!
 Do what it says on the message.
+
 
 ## The launcher crashes
 Update your GPU drivers. There have been known cases when doing this fixed the problem.
@@ -34,8 +35,34 @@ Restart your PC. Turn off ALL other programs that are not needed and could inter
 
 The **ONLY** program needed should be the launcher. It will launch everything else that is needed (Steam, Teamspeak, Arma).
 
-## Teamspeak put me in a channel where everyone is muted. I can't talk
+
+## GL: Minimum required OpenGL version (2.0) NOT found!
+
+[Due to the way RDP handles OpenGL applications](https://www.opengl.org/discussion_boards/showthread.php/198132-OpenGL-and-Microsoft-Remote-Desktop) (tries to tunnel the OpenGL commands to your local computer), you can't run the launcher through Remote Desktop. Try running it with VNC, instead. An already running executable is fine. You just can't start it while using RDP.
+
+
+# Teamspeak issues
+## Teamspeak put me in a channel where everyone is muted. I'm not playing yet and I can't talk
 That's how TFR works. Just start the game and connect to the server. You will be moved to the correct channel automatically, once you are in-game.
+
+## I'm playing now but I can't hear anyone (and no one can hear me)
+
+### Ensure your Task Force Arma 3 Radio plugin for TeamSpeak is enabled and try again
+
+Open Teamspeak and do:
+`Tools -> Options -> Addons -> Plugins`
+
+Ensure it says `Enabled` next to the Task Force Arma 3 Radio entry.
+Reload your plugin by clicking `Reload` and try again.
+
+### Uninstall the TFR plugin
+
+If that still doesn't help, uninstall the TFR plugin and let the launcher reinstall it.
+
+* Open the `C:\Users\<username>\AppData\Roaming\TS3Client\plugins` directory. Replace `<username>` with your username.
+* Physically delete `task_force_radio_win*.dll` files.
+* Restart the launcher and click INSTALL.
+
 
 ## It says it cannot find my Teamspeak installation
 Long story short, reinstalling Teamspeak fixes the issue in 100% of the cases.
@@ -53,31 +80,11 @@ Open Teamspeak and go to `Tools->Options->Addons` (->Plugins) and ensure the but
 
 Normally, this plugin should be enabled by default, but sometimes people misclick it and accidentally disable it. When the  ClientQuery plugin is disabled, the launcher cannot verify if you are connected to the right TS server so it assumes that you're not and opens a new connection.
 
-## I click play and it loads up Teamspeak but does not run Arma
-### Restart Steam and try again.
-If that doesn't help, keep reading below.
 
-### Turn off Steam and try again
-**DO NOT** run Steam yourself. Let the launcher do it.
 
-If that doesn't help, keep reading below.
-### Ensure your Task Force Arma 3 Radio plugin for TeamSpeak is enabled and try again
+# Arma issues
 
-Open Teamspeak and do:
-`Tools -> Options -> Addons -> Plugins`
-
-Ensure it says `Enabled` next to the Task Force Arma 3 Radio entry.
-Reload your plugin by clicking `Reload` and try again.
-
-### Uninstall the TFR plugin
-
-If that still doesn't help, uninstall the TFR plugin and let the launcher reinstall it.
-
-* Open the `C:\Users\<username>\AppData\Roaming\TS3Client\plugins` directory. Replace `<username>` with your username.
-* Physically delete `task_force_radio_win*.dll` files.
-* Restart the launcher and click INSTALL.
-
-## I click play and it does not run Arma
+## I click play and Arma is not started (and Teamspeak is started)
 ### Restart Steam and try again.
 If that doesn't help, keep reading below.
 
@@ -89,11 +96,8 @@ Do ctrl+alt+del and open the task manager. Then, see if you can see `Arma3.exe` 
 
 If it is there it means that the launcher launched Arma successfully but Arma itself seems to have a bug. You can try killing the process in the task manager and retrying.
 
-## GL: Minimum required OpenGL version (2.0) NOT found!
 
-[Due to the way RDP handles OpenGL applications](https://www.opengl.org/discussion_boards/showthread.php/198132-OpenGL-and-Microsoft-Remote-Desktop) (tries to tunnel the OpenGL commands to your local computer), you can't run the launcher through Remote Desktop. Try running it with VNC, instead. An already running executable is fine. You just can't start it while using RDP.
-
-## I have another problem not mentioned here
+# I have another problem not mentioned here
 **If it's related to the launcher**, [report it on github!](https://github.com/overfl0/Bulletproof-Arma-Launcher/issues)
 
 No, seriously! If it's not mentioned above, we probably don't know about it. If we don't know about it, we won't fix it. If we won't fix it... you will still have that problem.
