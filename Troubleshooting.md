@@ -8,6 +8,7 @@ Table of Contents
    * [Launcher Issues](#launcher-issues)
       * [The launcher doesn't work and shows me a message. I need help!](#the-launcher-doesnt-work-and-shows-me-a-message-i-need-help)
       * [The launcher crashes](#the-launcher-crashes)
+      * [Running Arma 3 launcher after Steam integrity check. Please wait...](#running-arma-3-launcher-after-steam-integrity-check-please-wait)
       * [GL: Minimum required OpenGL version (2.0) NOT found!](#gl-minimum-required-opengl-version-20-not-found)
    * [Teamspeak issues](#teamspeak-issues)
       * [Teamspeak put me in a channel where everyone is muted. I'm not playing yet and I can't talk](#teamspeak-put-me-in-a-channel-where-everyone-is-muted-im-not-playing-yet-and-i-cant-talk)
@@ -21,8 +22,8 @@ Table of Contents
          * [Restart Steam and try again.](#restart-steam-and-try-again)
          * [Turn off Steam and try again](#turn-off-steam-and-try-again)
          * [Check if Arma is not running in the background](#check-if-arma-is-not-running-in-the-background)
+      * [Files *********** are not signed by a key accepted by this server](#files--are-not-signed-by-a-key-accepted-by-this-server)
    * [I have another problem not mentioned here](#i-have-another-problem-not-mentioned-here)
-
 
 # General notes
 In case of ANY problems:
