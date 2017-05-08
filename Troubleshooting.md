@@ -62,6 +62,12 @@ Restart your PC. Turn off ALL other programs that are not needed and could inter
 The **ONLY** program needed should be the launcher. It will launch everything else that is needed (Steam, Teamspeak, Arma).
 
 
+## Running Arma 3 launcher after Steam integrity check. Please wait...
+This message should only be shown on the screen for a couple of seconds. If it stays there for more than 5 seconds, run the Arma Launcher manually:
+
+Open Steam, select Arma 3, click play. After Arma launcher opens, simply close it.
+
+
 ## GL: Minimum required OpenGL version (2.0) NOT found!
 
 [Due to the way RDP handles OpenGL applications](https://www.opengl.org/discussion_boards/showthread.php/198132-OpenGL-and-Microsoft-Remote-Desktop) (tries to tunnel the OpenGL commands to your local computer), you can't run the launcher through Remote Desktop. Try running it with VNC, instead. An already running executable is fine. You just can't start it while using RDP.
@@ -122,6 +128,16 @@ Do ctrl+alt+del and open the task manager. Then, see if you can see `Arma3.exe` 
 
 If it is there it means that the launcher launched Arma successfully but Arma itself seems to have a bug. You can try killing the process in the task manager and retrying.
 
+## Files *********** are not signed by a key accepted by this server
+You have previously put your installed mods inside the `Arma 3\Addons` directory (or any other directory exclusively for Arma files) and are now trying to connect to a strict server that does not allow superfluous files. Do exactly as the message says: `To play on this server, remove listed files (...)`
+
+Open the directory and remove all the files that are present there and clearly don't belong there (are listed on the message).
+
+After that, check your Arma 3 files integrity in Steam - this will re-download any files that should be there and have been erroneously deleted:
+
+Steam -> Arma 3 -> Properties -> Local Files -> Verify integrity of game files
+
+After that, restart the launcher.
 
 # I have another problem not mentioned here
 **If it's related to the launcher**, [report it on github!](https://github.com/overfl0/Bulletproof-Arma-Launcher/issues)
