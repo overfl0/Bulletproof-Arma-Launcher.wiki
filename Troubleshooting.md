@@ -45,6 +45,11 @@ Open your browser and press `Ctrl+j` to open the downloads window and then copy/
 
 If it's not in the list, download the launcher again and select "Save As" instead of "Run", this time.
 
+## What is the teamspeak IP?
+You don't need to know the teamspeak IP.
+
+Just start the game and connect to the server. You will automatically connect to the Teamspeak server.
+
 ## What is the teamspeak channel password?
 You don't need to know any password for that channel.
 
