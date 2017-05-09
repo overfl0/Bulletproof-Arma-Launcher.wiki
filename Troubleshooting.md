@@ -4,6 +4,7 @@ Table of Contents
    * [General notes](#general-notes)
    * [Questions](#questions)
       * [Where is the launcher installed?](#where-is-the-launcher-installed)
+      * [What is the teamspeak IP?](#what-is-the-teamspeak-ip)
       * [What is the teamspeak channel password?](#what-is-the-teamspeak-channel-password)
    * [Launcher Issues](#launcher-issues)
       * [The launcher doesn't work and shows me a message. I need help!](#the-launcher-doesnt-work-and-shows-me-a-message-i-need-help)
