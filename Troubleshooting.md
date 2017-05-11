@@ -24,6 +24,7 @@ Table of Contents
          * [Turn off Steam and try again](#turn-off-steam-and-try-again)
          * [Check if Arma is not running in the background](#check-if-arma-is-not-running-in-the-background)
       * [Files *********** are not signed by a key accepted by this server](#files--are-not-signed-by-a-key-accepted-by-this-server)
+      * [Arma doesn't load the mods / The (original) Arma 3 launcher started when I pressed PLAY](#arma-doesnt-load-the-mods--the-original-arma-3-launcher-started-when-i-pressed-play)
    * [I have another problem not mentioned here](#i-have-another-problem-not-mentioned-here)
 
 # General notes
@@ -148,10 +149,9 @@ After that, restart the launcher.
 
 ## Arma doesn't load the mods / The (original) Arma 3 launcher started when I pressed PLAY
 The reason Arma didn't load your plugins is because due to some bug on Arma's side, the original launcher is launched, instead of the game with the mods.
-
 After starting, it may want to download some mods by itself or if you click play (on Arma launcher), it will load the game without the right mods.
 
-The solution is to close the original Arma 3 launcher and try to reconnect with the launcher you were using, again.
+The solution is to close the original Arma 3 launcher and try to reconnect with the launcher you were using, again. Fortunately, this seems to happen only once.
 
 # I have another problem not mentioned here
 **If it's related to the launcher**, [report it on github!](https://github.com/overfl0/Bulletproof-Arma-Launcher/issues)
