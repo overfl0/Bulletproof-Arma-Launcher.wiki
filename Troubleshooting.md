@@ -146,6 +146,13 @@ Steam -> Arma 3 -> Properties -> Local Files -> Verify integrity of game files
 
 After that, restart the launcher.
 
+## Arma doesn't load the mods / The (original) Arma 3 launcher started when I pressed PLAY
+The reason Arma didn't load your plugins is because due to some bug on Arma's side, the original launcher is launched, instead of the game with the mods.
+
+After starting, it may want to download some mods by itself or if you click play (on Arma launcher), it will load the game without the right mods.
+
+The solution is to close the original Arma 3 launcher and try to reconnect with the launcher you were using, again.
+
 # I have another problem not mentioned here
 **If it's related to the launcher**, [report it on github!](https://github.com/overfl0/Bulletproof-Arma-Launcher/issues)
 
