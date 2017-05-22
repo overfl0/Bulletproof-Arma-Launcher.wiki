@@ -103,6 +103,10 @@ If that still doesn't help, uninstall the TFR plugin and let the launcher reinst
 * Physically delete `task_force_radio_win*.dll` files.
 * Restart the launcher and click INSTALL.
 
+## It still doesn't work
+Ensure you don't have two Teamspeak installations! First, let the launcher run TS instead of you running it manually to see if it starts working. Close TS and click PLAY. If it starts working, it probably means you have two TS installations and need to uninstall one of them (because the launcher is finding the other Teamspeak and installs your plugins to that other one).
+
+Also, search all of your drives for `task_force_radio_win32.dll` to locate where the launcher has installed TFR. If there are two locations with that file, you need to uninstall one of those Teamspeak installations.
 
 ## It says it cannot find my Teamspeak installation
 Long story short, reinstalling Teamspeak fixes the issue in 100% of the cases.
