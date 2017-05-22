@@ -141,6 +141,8 @@ Do ctrl+alt+del and open the task manager. Then, see if you can see `Arma3.exe` 
 
 If it is there it means that the launcher launched Arma successfully but Arma itself seems to have a bug. You can try killing the process in the task manager and retrying.
 
+Some people have reported that running the launcher as Administrator solved the problem.
+
 ## Files *********** are not signed by a key accepted by this server
 You have previously put your installed mods inside the `Arma 3\Addons` directory (or any other directory exclusively for Arma files) and are now trying to connect to a strict server that does not allow superfluous files. Do exactly as the message says: `To play on this server, remove listed files (...)`
 
