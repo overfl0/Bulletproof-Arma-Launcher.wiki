@@ -16,6 +16,7 @@ Table of Contents
       * [I'm playing now but I can't hear anyone (and no one can hear me)](#im-playing-now-but-i-cant-hear-anyone-and-no-one-can-hear-me)
          * [Ensure your Task Force Arma 3 Radio plugin for TeamSpeak is enabled and try again](#ensure-your-task-force-arma-3-radio-plugin-for-teamspeak-is-enabled-and-try-again)
          * [Uninstall the TFR plugin](#uninstall-the-tfr-plugin)
+      * [It still doesn't work](#it-still-doesnt-work)
       * [It says it cannot find my Teamspeak installation](#it-says-it-cannot-find-my-teamspeak-installation)
       * [I am already connected to a TS server but it connects me a second time when I click PLAY](#i-am-already-connected-to-a-ts-server-but-it-connects-me-a-second-time-when-i-click-play)
    * [Arma issues](#arma-issues)
