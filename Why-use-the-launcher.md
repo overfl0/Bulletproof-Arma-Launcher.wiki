@@ -5,6 +5,11 @@ You've been redirected to this page because you're most probably a (potential) p
 First of all, **that's fine!** It's good to be suspicious because you should care about your security and the security of your computer.
 We too care about the security and that's why we underwent many steps to make the launcher more secure (see below), but let's start with the basics.
 
+# TL;DR
+Yes, we know that you can set the game up perfectly fine by yourself. We built the launcher not for you but for  **everyone else** to ensure that THEY also can have the right mods and are connected to the right TS server so that YOU can play and communicate with them.
+
+Using the launcher is safe because it's signed with a Code Signing Certificate using my real name and it's not in my professional interest to be known as someone spreading viruses. Not convinced? Search if people have caught any viruses using this launcher on google.
+
 # Why are we using the launcher for Frontline
 
 ```to be filled later```
